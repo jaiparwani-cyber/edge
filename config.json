@@ -1,0 +1,18 @@
+{
+  "model_paths": {
+    "vosk": "models/vosk-model-small-hi-0.22",
+    "nllb": "models/nllb",
+    "nllb_quant": "models/nllb_quant/nllb_quant.pt"
+  },
+  "hyperparameters": {
+    "learning_rate": 2e-5,
+    "batch_size": 4,
+    "epochs": 3,
+    "audio_rate": 16000,
+    "chunk_size": 4000
+  },
+  "languages": {
+    "source": "hin_Deva",
+    "target": "mal_Mlym"
+  }
+}
